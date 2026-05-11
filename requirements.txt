@@ -1,0 +1,51 @@
+# DT-SDG Research Pipeline — Python Dependencies
+# Tested on Python 3.13.5
+# Generated 2026-05-10
+
+# Core data manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Sentence embeddings and NLP
+sentence-transformers>=2.5.0
+torch>=2.0.0
+transformers>=4.30.0
+
+# Network analysis
+networkx>=3.0
+python-louvain>=0.16
+
+# Dimensionality reduction
+umap-learn>=0.5.4
+scikit-learn>=1.3.0
+
+# Statistical analysis
+statsmodels>=0.14.0
+scipy>=1.11.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Configuration and logging
+pyyaml>=6.0
+loguru>=0.7.0
+
+# Progress bars (optional but helpful)
+tqdm>=4.65.0
+
+# Excel I/O (for findings catalog)
+openpyxl>=3.1.0
+
+# Optional: Apple Silicon acceleration
+# torch with MPS support is included in the torch package
+
+# Optional: BERTopic for supplementary topic modeling (if running Strategy E)
+# bertopic>=0.15.0
+# hdbscan>=0.8.33
+
+# Development dependencies (not required for running the pipeline)
+# pytest>=7.4.0
+# black>=23.0.0
+# mypy>=1.5.0
+# ruff>=0.0.290

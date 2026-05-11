@@ -1,0 +1,272 @@
+# Impact Claim Extraction Configuration
+# This file is loaded by Module 6.5 (impact.py).
+# Edit lexicons before running if you want to revise the operationalization.
+
+# ---------------------------------------------------------------------------
+# CLAIM IDENTIFICATION
+# ---------------------------------------------------------------------------
+# A sentence is retained as a "claim" only if it contains BOTH:
+#   1. A causal/evaluative verb pattern (claim_verbs)
+#   2. A DT-related noun pattern (dt_nouns) OR a sustainability noun (sustain_nouns)
+
+claim_verbs:
+  - 'improve(s|d|ment|ing)?'
+  - 'enhance(s|d|ment|ing)?'
+  - 'increase(s|d|ing)?'
+  - 'reduce(s|d|ing)?'
+  - 'decrease(s|d|ing)?'
+  - 'support(s|ed|ing)?'
+  - 'enable(s|d|ing)?'
+  - 'facilitate(s|d|ing)?'
+  - 'accelerate(s|d|ing)?'
+  - 'mitigate(s|d|ing)?'
+  - 'foster(s|ed|ing)?'
+  - 'promote(s|d|ing)?'
+  - 'drive(s|n|ing)?'
+  - 'lead(s|ing)? to'
+  - 'contribute(s|d|ing)? to'
+  - 'result(s|ed|ing)? in'
+  - 'find(s|ing)?'
+  - 'show(s|ed|n|ing)?'
+  - 'demonstrate(s|d|ing)?'
+  - 'reveal(s|ed|ing)?'
+  - 'indicate(s|d|ing)?'
+  - 'suggest(s|ed|ing)?'
+  - 'observe(s|d|ing)?'
+  - 'detect(s|ed|ing)?'
+  - 'measure(s|d|ing)?'
+  - 'document(s|ed|ing)?'
+  - 'report(s|ed|ing)?'
+  - 'establish(es|ed|ing)?'
+  - 'has (a |an )?(positive|negative|null|significant|insignificant)'
+  - 'have (a |an )?(positive|negative|null|significant|insignificant)'
+  - 'effect(s)? on'
+  - 'effect(s)? of'
+  - 'impact(s)? on'
+  - 'impact(s)? of'
+  - 'relationship (between|with)'
+  - 'association (between|with)'
+  - 'influence(s|d|ing)?'
+  - 'associate(s|d) with'
+  - 'correlate(s|d) with'
+  - 'predict(s|ed|ing)?'
+
+dt_nouns:
+  - 'digital transformation'
+  - 'digitalization'
+  - 'digitization'
+  - 'digital technolog(y|ies)'
+  - 'digital innovation'
+  - 'digital tool(s)?'
+  - 'digital platform(s)?'
+  - 'digital infrastructure'
+  - 'digital system(s)?'
+  - 'digital solution(s)?'
+  - 'digital intervention(s)?'
+  - 'digital adoption'
+  - 'ICT'
+  - 'information (and )?communication technolog(y|ies)'
+  - 'artificial intelligence'
+  - '\bAI\b'
+  - 'machine learning'
+  - 'IoT'
+  - 'internet of things'
+  - 'blockchain'
+  - 'big data'
+  - 'cloud computing'
+  - 'platform(s)?'
+  - 'algorithm(s)?'
+  - 'automation'
+  - 'robotic(s)?'
+  - 'digital twin(s)?'
+  - 'smart (system|technology|grid|city|cities|infrastructure)'
+
+sustain_nouns:
+  - 'sustainab(le|ility)'
+  - 'SDG(s)?'
+  - 'sustainable development'
+  - 'environmental'
+  - 'social impact'
+  - 'inclusion'
+  - 'equity'
+  - 'inequality'
+  - 'poverty'
+  - 'food security'
+  - 'health(care)?'
+  - 'education'
+  - 'gender'
+  - 'water'
+  - 'energy'
+  - 'climate'
+  - 'emission(s)?'
+  - 'carbon'
+  - 'biodiversity'
+  - 'ecosystem(s)?'
+  - 'governance'
+  - 'employment'
+  - 'decent work'
+  - 'circular(ity)?'
+  - 'waste'
+  - 'resilience'
+  - 'adaptation'
+  - 'mitigation'
+
+# ---------------------------------------------------------------------------
+# DIRECTION CLASSIFICATION
+# ---------------------------------------------------------------------------
+
+direction_lexicons:
+  positive:
+    strong:
+      - 'significantly improve(s|d)?'
+      - 'substantially (improve|enhance|increase|reduce)'
+      - 'strongly (positive|associate|correlate|support)'
+      - 'considerably (improve|enhance|reduce)'
+      - 'markedly (improve|enhance|increase)'
+      - 'major (improvement|increase|gain|benefit)'
+      - 'large (positive|effect|impact|gain)'
+      - 'highly effective'
+      - 'consistent(ly)? positive'
+      - 'robust(ly)? positive'
+      - 'clear(ly)? (positive|beneficial)'
+    weak:
+      - '(slightly|modestly|marginally) (improve|enhance|increase|reduce)'
+      - 'small (positive|effect|impact|gain)'
+      - 'limited (positive|improvement|benefit)'
+      - 'weak(ly)? positive'
+      - 'modest (improvement|increase|gain)'
+      - 'partial(ly)? (improve|support)'
+    generic:
+      - 'improve(s|d|ment)?'
+      - 'enhance(s|d|ment)?'
+      - 'increase(s|d)?'
+      - 'reduce(s|d)?'
+      - 'decrease(s|d)?'
+      - 'positive (effect|impact|relationship|association)'
+      - 'beneficial'
+      - 'success(ful)?'
+      - 'effective'
+      - 'help(s|ed|ful)?'
+      - 'support(s|ed)'
+      - 'enable(s|d)'
+      - 'facilitate(s|d)'
+      - 'foster(s|ed)'
+      - 'drive(s|n)'
+      - 'promote(s|d)'
+      - 'accelerate(s|d)'
+      - 'contribute(s|d) to'
+
+  negative:
+    strong:
+      - 'significantly (worse|deteriorate|harm|damage)'
+      - 'substantially (decrease|reduce|harm)'
+      - 'strongly (negative|adverse)'
+      - 'considerably (worse|harm|damage)'
+      - 'major (negative|adverse|harm|damage)'
+      - 'large negative'
+      - 'severe(ly)? (negative|harmful|adverse)'
+      - 'consistent(ly)? negative'
+      - 'clear(ly)? (negative|adverse|harmful)'
+    weak:
+      - 'slight(ly)? (negative|harm|adverse)'
+      - 'small negative'
+      - 'limited (negative|adverse|harm)'
+      - 'modest negative'
+      - 'weak(ly)? negative'
+    generic:
+      - 'worsen(s|ed|ing)?'
+      - 'harm(s|ed|ful|ing)?'
+      - 'damage(s|d|ing)?'
+      - 'undermine(s|d|ing)?'
+      - 'erode(s|d|ing)?'
+      - 'negative (effect|impact|relationship|association)'
+      - 'adverse (effect|impact|outcome)'
+      - 'detrimental'
+      - 'counterproductive'
+      - 'hinder(s|ed|ing)?'
+      - 'impede(s|d|ing)?'
+      - 'inhibit(s|ed|ing)?'
+      - 'fail(s|ed|ing|ure)?'
+      - 'displace(s|d|ing)?'
+      - 'disrupt(s|ed|ing)?'   # context-dependent; treated as cautionary negative
+      - 'inequit(y|able)'
+
+  "null":
+    generic:
+      - 'no significant (effect|impact|relationship|association|difference)'
+      - 'not significantly'
+      - 'insignificant (effect|impact)'
+      - 'no (effect|impact|relationship|association|evidence)'
+      - 'null (effect|finding|result)'
+      - 'no clear (effect|impact|evidence)'
+      - 'do(es)? not (improve|enhance|reduce|increase)'
+      - 'did not (improve|enhance|reduce|increase)'
+      - 'fail(s|ed) to (find|detect|show|demonstrate)'
+      - 'no statistically significant'  # CONDITIONAL = positive/negative effect contingent on a condition
+  conditional:
+    generic:
+      - '\bif\b.{1,80}(improve|enhance|reduce|increase|effect|impact)'
+      - 'when .{1,80}(improve|enhance|reduce|increase|effect|impact)'
+      - 'under (certain|specific) (conditions|circumstances|contexts)'
+      - 'depend(s|ent|ing) on'
+      - 'contingent (on|upon)'
+      - 'moderate(s|d|ing) (the|a)? (effect|relationship|impact)'
+      - 'mediate(s|d|ing) (the|a)? (effect|relationship|impact)'
+      - 'only when'
+      - 'provided that'
+      - 'subject to'
+      - 'context(ual)? (factor|condition|effect)'
+      - 'heterogeneous (effect|impact)'
+
+  # MIXED = both positive and negative claims in same sentence
+  mixed_markers:
+    - 'however'
+    - 'but also'
+    - 'although'
+    - 'while .{1,60}(also|but|yet)'
+    - 'on the other hand'
+    - 'trade.?off(s)?'
+    - 'tension(s)?'
+    - 'paradox(ical)?'
+    - 'simultaneously'
+
+# ---------------------------------------------------------------------------
+# SDG ATTRIBUTION
+# ---------------------------------------------------------------------------
+# Sentence-level SDG attribution: a sentence is "explicitly SDG-marked" if
+# it contains an SDG number, the SDG title, or strongly characteristic
+# domain vocabulary. Otherwise, hybrid mode falls back to paper-level.
+
+sdg_explicit_markers:
+  SDG1: ['SDG ?1\b', 'goal 1\b', 'no poverty', 'poverty alleviation', 'extreme poverty']
+  SDG2: ['SDG ?2\b', 'goal 2\b', 'zero hunger', 'food security', 'malnutrition', 'agricultural productivity']
+  SDG3: ['SDG ?3\b', 'goal 3\b', 'good health', 'health(care)? outcome', 'mortality', 'epidem', 'telemedicine', 'mhealth']
+  SDG4: ['SDG ?4\b', 'goal 4\b', 'quality education', 'learning outcome', 'literacy', 'student performance']
+  SDG5: ['SDG ?5\b', 'goal 5\b', 'gender equality', 'gender gap', 'women.{0,30}empower', 'gender inequality']
+  SDG6: ['SDG ?6\b', 'goal 6\b', 'clean water', 'water (and )?sanitation', 'drinking water', 'water quality']
+  SDG7: ['SDG ?7\b', 'goal 7\b', 'clean energy', 'renewable energy', 'energy access', 'energy efficiency']
+  SDG8: ['SDG ?8\b', 'goal 8\b', 'decent work', 'economic growth', 'employment', 'labor market', 'labour market']
+  SDG9: ['SDG ?9\b', 'goal 9\b', 'industry.{0,20}innovation', 'infrastructure', 'industrial(i[sz]ation)?', 'innovation']
+  SDG10: ['SDG ?10\b', 'goal 10\b', 'reduced inequalit', 'inequality reduction', 'income inequality']
+  SDG11: ['SDG ?11\b', 'goal 11\b', 'sustainable cit', 'urban (sustainab|infrastructure|planning)', 'smart city', 'smart cities']
+  SDG12: ['SDG ?12\b', 'goal 12\b', 'responsible (consumption|production)', 'sustainable consumption', 'circular economy']
+  SDG13: ['SDG ?13\b', 'goal 13\b', 'climate action', 'climate change', 'greenhouse gas', 'carbon emission', 'decarboniz']
+  SDG14: ['SDG ?14\b', 'goal 14\b', 'life below water', 'marine (ecosystem|conservation)', 'ocean(s)?', 'fisher(y|ies)']
+  SDG15: ['SDG ?15\b', 'goal 15\b', 'life on land', 'biodiversity', 'forest(s|ry)?', 'deforestation', 'land degradation']
+  SDG16: ['SDG ?16\b', 'goal 16\b', 'peace.{0,20}justice', 'governance', 'institutional', 'corruption', 'rule of law']
+  SDG17: ['SDG ?17\b', 'goal 17\b', 'partnership.{0,20}goal', 'multi.?stakeholder', 'capacity.?building']
+
+# ---------------------------------------------------------------------------
+# RUNTIME OPTIONS
+# ---------------------------------------------------------------------------
+
+extraction:
+  source_sections: ['findings', 'discussion']   # only extract claims from these
+  min_sentence_length: 8       # words; skip very short fragments
+  max_sentence_length: 80      # words; skip very long sentences (likely concatenation errors)
+  use_spacy: true              # use spacy sentencizer; fallback to regex if unavailable
+
+variants:
+  primary: 'standard_hybrid'   # used in df_master_global_with_impact downstream
+  taxonomies: ['simple', 'standard', 'granular']
+  attributions: ['paper', 'sentence', 'hybrid']

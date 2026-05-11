@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this pipeline or its outputs, please cite as below."
+title: "DT-SDG Research Pipeline: Stakeholder-Mediated Structural Analysis of Digital Transformation Outcomes Across the Sustainable Development Goals"
+version: 1.0.0
+date-released: 2026-05-10
+type: software
+authors:
+  - family-names: "Farhadian"
+    given-names: "Gelareh"
+    affiliation: "Fairleigh Dickinson University"
+  - family-names: "Ghodrat"
+    given-names: "Mohsen"
+    affiliation: "University Canada West"
+  - family-names: "Saeedi"
+    given-names: "Mohsen"
+    affiliation: "Simon Fraser University"
+
+repository-code: "https://github.com/GelarehGF/DT-SDG-Synthesis-Pipeline"
+license: MIT
+keywords:
+  - digital transformation
+  - sustainable development goals
+  - SDG
+  - stakeholder analysis
+  - network analysis
+  - computational social science
+  - systematic review
+  - text mining
+
+abstract: >
+  A pre-registered analysis pipeline for systematic examination of the digital
+  transformation (DT) and sustainable development goals (SDGs) literature.
+  Analyses 62,241 evidence claims from 2,836 papers using sentence embeddings,
+  community detection, stakeholder extraction, and statistical inference.
+  Identifies the marginalized-stakeholder paradox, government's catalytic role
+  in DT-SDG outcomes, and the asymmetric pattern of government effects across
+  theory and SDG combinations.
+
+preferred-citation:
+  type: article
+  title: "Stakeholder-Mediated Structural Analysis of Digital Transformation Outcomes Across the Sustainable Development Goals"
+  authors:
+    - family-names: "Farhadian"
+      given-names: "Gelareh"
+      affiliation: "Fairleigh Dickinson University"
+    - family-names: "Ghodrat"
+      given-names: "Mohsen"
+      affiliation: "University Canada West"
+    - family-names: "Saeedi"
+      given-names: "Mohsen"
+      affiliation: "Simon Fraser University"
+  year: 2026
+  notes: "Pre-registered analysis pipeline at https://github.com/GelarehGF/DT-SDG-Synthesis-Pipeline"

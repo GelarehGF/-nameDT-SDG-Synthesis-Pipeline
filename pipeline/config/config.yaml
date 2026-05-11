@@ -1,0 +1,188 @@
+# DT-SDG Research Pipeline Configuration
+# Version: 1.0.0
+# Last updated: 2026-05-10
+#
+# All thresholds, paths, and model parameters live here.
+# Modify with caution — analytical choices are pre-registered for Modules 07–08.
+
+# ============================================================
+# Reproducibility settings (LOCKED — do not change)
+# ============================================================
+
+reproducibility:
+  random_seed: 42
+  numpy_seed: 42
+  torch_seed: 42
+
+# ============================================================
+# Embedding model
+# ============================================================
+
+embedding:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  dimensions: 384
+  batch_size: 128                # Reduce to 32 if OOM
+  device: "auto"                 # auto, cpu, cuda, mps
+  cache_dir: ".cache/embeddings"
+  normalize: true
+
+# ============================================================
+# Similarity thresholds
+# ============================================================
+
+thresholds:
+  paper_paper: 0.65              # τ_paper — Module 04 clustering
+  stakeholder: 0.45              # τ_stakeholder — Module 07 extraction (see Amendment 1)
+  bipartite_edge: 0.40           # τ for bipartite graph edges
+
+# ============================================================
+# Clustering parameters
+# ============================================================
+
+clustering:
+  louvain:
+    resolution: 1.0
+    random_state: 42
+    threshold: 1e-7
+  hierarchical:
+    method: "ward"
+    metric: "euclidean"
+  umap:
+    n_neighbors: 15
+    min_dist: 0.1
+    n_components: 2
+    random_state: 42
+
+# ============================================================
+# Statistical tests
+# ============================================================
+
+statistical_tests:
+  alpha: 0.05
+  bonferroni_correction: true     # For multiple comparisons
+  bootstrap_iterations: 1000
+  ci_method: "wilson"             # For binomial proportions
+
+# ============================================================
+# Stakeholder analysis
+# ============================================================
+
+stakeholders:
+  ontology_path: "pipeline/config/stakeholder_ontology.yaml"
+  min_anchors_per_category: 6
+  marginalized_threshold: 0.30    # H1 hypothesis benchmark
+  hypothesis_tests:
+    h1: true   # Distribution
+    h2: true   # Direction
+    h3: true   # Centrality
+    h4: true   # Mediation
+
+# ============================================================
+# Paths (relative to repository root)
+# ============================================================
+
+paths:
+  data_dir: "data"
+  outputs_dir: "outputs"
+  logs_dir: "logs"
+  cache_dir: ".cache"
+
+  # Required input files
+  claims_csv: "data/claims.csv"
+  papers_csv: "data/papers.csv"
+
+  # Module output subdirectories (auto-created)
+  module_outputs:
+    "09": "outputs/09_bipartite"
+    "10": "outputs/10_validation"
+    "11": "outputs/11_multiclustering"
+    "11_5": "outputs/11_5_investigation"
+    "12": "outputs/12_impact"
+    "12_5": "outputs/12_5_stakeholder_proxy"
+    "13": "outputs/13_statistical_tests"
+    "14": "outputs/14_stakeholder_extraction"
+    "15": "outputs/15_stakeholder_networks"
+    "16": "outputs/16_government_deepdive"
+    "17": "outputs/17_government_networks"
+
+# ============================================================
+# SDG, theory, technology, outcome categories
+# ============================================================
+
+categories:
+  sdgs:
+    - SDG1
+    - SDG2
+    - SDG3
+    - SDG4
+    - SDG5
+    - SDG6
+    - SDG7
+    - SDG8
+    - SDG9
+    - SDG10
+    - SDG11
+    - SDG12
+    - SDG13
+    - SDG14
+    - SDG15
+    - SDG16
+    - SDG17
+
+  theories:
+    - TOE                       # Technology-Organization-Environment
+    - STS                       # Sociotechnical Systems
+    - Just_Digital              # Digital Justice
+    - UTAUT                     # Unified Theory of Acceptance and Use of Technology
+    - Stakeholder_Theory
+    - RBV                       # Resource-Based View
+    - Dynamic_Capabilities
+    - TAM                       # Technology Acceptance Model
+    - IDT                       # Innovation Diffusion Theory
+
+  technologies:
+    - AI
+    - platform
+    - digital_twin
+    - blockchain
+    - big_data
+    - cloud
+    - IoT
+    - automation
+
+  outcomes:
+    - efficiency
+    - productivity
+    - innovation
+    - access
+    - equity
+    - inclusion
+    - governance
+    - sustainability
+    - circularity
+    - climate_mitigation
+    - resilience
+
+# ============================================================
+# Logging
+# ============================================================
+
+logging:
+  level: "INFO"                   # DEBUG, INFO, WARNING, ERROR
+  rotation: "10 MB"
+  retention: 30                   # days
+  format: "{time:YYYY-MM-DD HH:mm:ss} | {level: <8} | {name} - {message}"
+
+# ============================================================
+# Figure settings
+# ============================================================
+
+figures:
+  dpi: 300
+  format: "png"
+  font_family: "DejaVu Sans"
+  figure_size:
+    standard: [10, 6]
+    wide: [14, 6]
+    tall: [10, 10]
+    heatmap: [13, 9]

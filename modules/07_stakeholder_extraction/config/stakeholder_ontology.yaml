@@ -1,0 +1,258 @@
+# Stakeholder Ontology v1.0 — DT-SDG Stakeholder Extraction
+# Pre-registered: 2026-05-10
+# Grounded in: Freeman (1984), Mitchell-Agle-Wood (1997), DT-SDG-specific literature
+
+# 15 categories organized into 3 groups:
+# - PRIMARY (5): direct economic relationship with the firm
+# - SECONDARY (5): indirect relationship
+# - MARGINALIZED (5): equity-focused, often under-represented in management research
+
+# Each category has 6-8 anchor sentences for centroid embedding.
+# Anchor sentences are written in claim-style prose to match the corpus syntax.
+
+stakeholder_categories:
+
+  # =================================================================
+  # PRIMARY STAKEHOLDERS
+  # =================================================================
+
+  firms_companies:
+    group: primary
+    description: "Business organizations of various sizes; for-profit entities adopting DT"
+    anchors:
+      - "Firms adopt digital technologies to improve their operations and competitiveness."
+      - "Companies implement digital transformation to gain strategic advantage."
+      - "Small and medium enterprises (SMEs) face barriers in adopting digital tools."
+      - "Multinational corporations leverage digital platforms for global operations."
+      - "Startups develop digital solutions for sustainability challenges."
+      - "Manufacturers integrate IoT and automation to improve production efficiency."
+      - "Industry incumbents transform their business models through digitalization."
+      - "MSMEs in developing economies adopt mobile-based digital tools."
+
+  employees_workers:
+    group: primary
+    description: "Workers, professionals, and labor affected by DT in workplaces"
+    anchors:
+      - "Employees adapt to new digital tools and work processes in transformed workplaces."
+      - "Workers experience changes in skills requirements due to automation."
+      - "The workforce undergoes reskilling and upskilling for digital readiness."
+      - "Professionals use digital platforms to perform their tasks more efficiently."
+      - "Labor unions negotiate the implications of digital transformation for workers."
+      - "Staff training programs address the digital skills gap in organizations."
+      - "Frontline workers benefit from digital tools that augment their work."
+      - "Knowledge workers collaborate through digital platforms remotely."
+
+  consumers_customers:
+    group: primary
+    description: "End-users, customers, and consumers of DT-enabled products and services"
+    anchors:
+      - "Consumers benefit from digital services that improve their daily lives."
+      - "Customers access products through e-commerce platforms and digital channels."
+      - "End-users adopt mobile applications for various daily tasks and services."
+      - "Buyers compare products online before making purchasing decisions."
+      - "Clients receive personalized services through AI-driven recommendation systems."
+      - "Service users access digital health, education, and financial services."
+      - "Households adopt smart home technologies for energy management."
+      - "Individuals use digital identity systems to access government services."
+
+  investors_shareholders:
+    group: primary
+    description: "Capital providers, financiers, fund managers, ESG investors"
+    anchors:
+      - "Investors evaluate firms based on their digital transformation strategies."
+      - "Shareholders pressure companies to disclose ESG and sustainability metrics."
+      - "Venture capital funds invest in digital technologies for sustainability."
+      - "Impact investors seek financial returns alongside social and environmental impact."
+      - "Institutional investors apply ESG criteria to investment decisions."
+      - "Financial institutions provide capital for digital innovation projects."
+      - "Pension funds incorporate sustainability considerations into portfolio allocation."
+      - "Capital markets reward firms with strong sustainability performance."
+
+  suppliers_supply_chain:
+    group: primary
+    description: "Vendors, contractors, and supply chain partners"
+    anchors:
+      - "Suppliers digitize their operations to integrate with buyers' platforms."
+      - "Supply chain partners share data through blockchain to improve traceability."
+      - "Vendors adopt digital procurement systems to compete for contracts."
+      - "Contractors work with firms to implement digital solutions."
+      - "Distributors leverage digital platforms to reach end markets."
+      - "Logistics providers use IoT for real-time tracking of goods."
+      - "Subcontractors face pressure to digitize for supply chain integration."
+      - "Tier-1 and tier-2 suppliers adapt to buyers' digital procurement requirements."
+
+  # =================================================================
+  # SECONDARY STAKEHOLDERS
+  # =================================================================
+
+  government_state:
+    group: secondary
+    description: "Government, regulators, public sector agencies, policymakers"
+    anchors:
+      - "Government agencies regulate digital platforms and data practices."
+      - "Policymakers design frameworks for digital transformation and SDG alignment."
+      - "Regulators enforce data protection and digital safety standards."
+      - "Public sector institutions adopt e-government to improve service delivery."
+      - "The state invests in digital infrastructure to enable transformation."
+      - "Ministries coordinate national strategies for digital development."
+      - "Local governments implement smart city initiatives."
+      - "Tax authorities use digital systems to improve revenue collection."
+
+  civil_society_ngos:
+    group: secondary
+    description: "Non-profits, advocacy groups, social movements, civil society"
+    anchors:
+      - "NGOs advocate for digital rights and equitable access to technology."
+      - "Non-profit organizations deploy digital tools for social impact."
+      - "Civil society organizations monitor corporate sustainability practices."
+      - "Advocacy groups campaign for inclusive digital transformation."
+      - "Social movements use digital platforms for mobilization and awareness."
+      - "Foundations fund digital initiatives for development outcomes."
+      - "Watchdog organizations track digital privacy and accountability."
+      - "Community-based organizations bridge digital divides at the grassroots."
+
+  academia_researchers:
+    group: secondary
+    description: "Universities, scholars, researchers, scientists"
+    anchors:
+      - "Researchers investigate the effects of digital technologies on sustainability."
+      - "Academic institutions partner with industry on digital innovation."
+      - "Scholars analyze the social implications of digital transformation."
+      - "Universities prepare graduates for the digital economy."
+      - "Scientists develop new digital tools for environmental monitoring."
+      - "Research collaborations advance the science of sustainability."
+      - "Academic publications shape policy and practice in DT-SDG."
+      - "Higher education institutions integrate digital skills into curricula."
+
+  communities:
+    group: secondary
+    description: "Local communities, residents, neighborhoods (geographic communities)"
+    anchors:
+      - "Local communities adopt digital tools to address local challenges."
+      - "Residents engage with smart city initiatives in their neighborhoods."
+      - "Community members participate in digital governance and consultation."
+      - "Neighborhoods benefit from digital infrastructure investments."
+      - "Local populations adapt to digital service delivery in their regions."
+      - "Place-based initiatives use digital tools for community development."
+      - "Urban communities engage with municipal digital platforms."
+      - "Community resilience is strengthened by digital connectivity."
+
+  international_organizations:
+    group: secondary
+    description: "UN, OECD, World Bank, IMF, EU, regional bodies, intergovernmental"
+    anchors:
+      - "The United Nations promotes digital technologies for the SDGs."
+      - "The OECD provides guidance on digital transformation in member countries."
+      - "The World Bank funds digital infrastructure in developing nations."
+      - "The European Union sets standards for digital sustainability."
+      - "Intergovernmental organizations coordinate cross-border digital policy."
+      - "Multilateral institutions support capacity building in digital governance."
+      - "The IMF examines macroeconomic effects of digitalization."
+      - "Regional bodies harmonize digital regulations across member states."
+
+  # =================================================================
+  # MARGINALIZED / EQUITY-FOCUSED STAKEHOLDERS
+  # =================================================================
+
+  women_gender:
+    group: marginalized
+    description: "Women, girls, gender minorities; gender-disaggregated impacts"
+    anchors:
+      - "Women face barriers in accessing and using digital technologies."
+      - "Gender gaps in digital skills persist across many regions."
+      - "Female entrepreneurs leverage digital platforms to grow their businesses."
+      - "Girls' access to digital education shapes future workforce participation."
+      - "Women in agriculture use mobile platforms to improve their livelihoods."
+      - "Gender-based digital divides intersect with economic inequalities."
+      - "Female workers in informal economies adopt mobile money services."
+      - "Women's empowerment through digital inclusion improves household outcomes."
+
+  low_income_poverty:
+    group: marginalized
+    description: "Poor, low-income, vulnerable, underserved populations"
+    anchors:
+      - "Low-income households gain access to financial services via mobile platforms."
+      - "Poor populations benefit from targeted digital welfare programs."
+      - "Vulnerable groups face exclusion from digital service infrastructures."
+      - "Underserved communities require subsidized digital connectivity."
+      - "Poverty reduction programs incorporate digital cash transfer mechanisms."
+      - "The bottom of the pyramid is reached through mobile-first solutions."
+      - "Marginalized populations need affordable digital tools for inclusion."
+      - "Disadvantaged groups face the digital divide in access and skills."
+
+  rural_smallholders:
+    group: marginalized
+    description: "Rural populations, smallholder farmers, peasants, village communities"
+    anchors:
+      - "Rural farmers adopt mobile platforms to access markets and information."
+      - "Smallholder agriculture benefits from precision farming technologies."
+      - "Peasant communities adapt traditional practices with digital tools."
+      - "Village-level digital infrastructure connects remote populations."
+      - "Rural areas face slower digital adoption due to connectivity gaps."
+      - "Agricultural producers use weather and market data for decision-making."
+      - "Rural cooperatives leverage digital platforms for collective action."
+      - "Farmers in developing economies access advisory services via SMS."
+
+  youth_children:
+    group: marginalized
+    description: "Children, youth, young people, students"
+    anchors:
+      - "Young people engage with digital education platforms for learning."
+      - "Youth develop digital skills for future employment."
+      - "Children access educational content through digital learning tools."
+      - "Students use online platforms for distance and blended learning."
+      - "Adolescents navigate the opportunities and risks of digital media."
+      - "Young entrepreneurs build businesses on digital platforms."
+      - "Youth-led initiatives leverage digital tools for civic engagement."
+      - "Educational technology shapes learning outcomes for future generations."
+
+  indigenous_disabilities:
+    group: marginalized
+    description: "Indigenous peoples, persons with disabilities, accessibility advocates"
+    anchors:
+      - "Indigenous communities adapt digital tools to preserve cultural heritage."
+      - "Native peoples use digital platforms to share traditional knowledge."
+      - "Persons with disabilities benefit from accessible digital design."
+      - "Accessibility features in digital products serve diverse user needs."
+      - "Indigenous knowledge systems intersect with digital technologies."
+      - "Disability advocacy shapes inclusive digital design principles."
+      - "Hearing-impaired users access services through visual digital interfaces."
+      - "Visually-impaired persons use screen readers to navigate digital content."
+
+
+# =================================================================
+# EXTRACTION CONFIGURATION
+# =================================================================
+
+extraction_config:
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  similarity_threshold: 0.45          # PATCH v3: lowered from 0.50 per pre-registered Problem 3 protocol (yields at 0.50 produced <30% any-tag coverage)
+  threshold_sweep: [0.40, 0.45, 0.50, 0.55]   # for stability analysis
+  multilabel: true                     # claims can mention multiple stakeholders
+  min_anchor_centroid_components: 6   # minimum anchors per category
+  centroid_computation: "mean_normalized"   # mean of normalized anchor embeddings
+
+# =================================================================
+# PRE-REGISTERED HYPOTHESES (locked 2026-05-10)
+# =================================================================
+
+hypotheses:
+  H1:
+    statement: "Firms and governments will dominate stakeholder mentions; marginalized stakeholders (women, low-income, rural, youth) will be under-represented in absolute counts."
+    test: "Compare frequency distributions across 15 categories. Reject H1 if marginalized stakeholders collectively exceed 30% of mentions."
+    expected_direction: "Firms + government > 50% of all mentions"
+
+  H2:
+    statement: "Claims mentioning marginalized stakeholders will have lower % positive impact than claims mentioning firms — UNLESS Module 12.5 finding holds (stakeholder framing closes equity gap)."
+    test: "Two-proportion z-test, marginalized vs firms, on % positive."
+    expected_direction: "Initial expectation: firms > marginalized; alternative based on Module 12.5: marginalized ≥ firms"
+
+  H3:
+    statement: "Firms will have highest eigenvector centrality in stakeholder co-occurrence network. Marginalized stakeholders will be peripheral."
+    test: "Eigenvector centrality on stakeholder co-occurrence network N4. Reject H3 if marginalized > firms in centrality."
+    expected_direction: "firms_companies > all marginalized categories"
+
+  H4:
+    statement: "Stakeholder presence will mediate the SDG-direction relationship. The SDG attention asymmetry (Module 12 finding) will partially be explained by stakeholder concentration patterns."
+    test: "Logistic regression: Pr(positive | SDG, stakeholder, technology, outcome). If stakeholder coefficients are significant after controlling for SDG, mediation supported."
+    expected_direction: "Stakeholder coefficients significant; SDG coefficients reduced after stakeholder added"
